@@ -1,6 +1,6 @@
 """WOLF 13 independent public Chromium on GitHub Actions, not a fake cloud claim."""
-from pathlib import Path
 import unittest
+from pathlib import Path
 
 ROOT = Path("android/app/src/main/java/ai/wolf/autopilot")
 

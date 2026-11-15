@@ -2,8 +2,8 @@
 
 Structural/contract tests do NOT replace an Android device roundtrip test.
 """
-from pathlib import Path
 import unittest
+from pathlib import Path
 
 SOURCE = Path("android/app/src/main/java/ai/wolf/autopilot")
 

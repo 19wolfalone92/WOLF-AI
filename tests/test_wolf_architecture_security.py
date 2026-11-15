@@ -3,8 +3,8 @@
 These tests are intentionally dependency-free and run on GitHub Actions
 without Android SDK, account tokens, a browser or network calls.
 """
-from pathlib import Path
 import unittest
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 JAVA = ROOT / "android/app/src/main/java/ai/wolf/autopilot"

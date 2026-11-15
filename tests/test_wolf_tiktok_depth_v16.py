@@ -1,6 +1,6 @@
 """WOLF 16 Android source contracts and bounded depth/TikTok Studio UI."""
-from pathlib import Path
 import unittest
+from pathlib import Path
 
 ROOT=Path("android/app/src/main/java/ai/wolf/autopilot")
 

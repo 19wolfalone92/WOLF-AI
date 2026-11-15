@@ -10,14 +10,13 @@ when developer approvals and video.publish scope are available.
 from __future__ import annotations
 
 import argparse
-import os
 import re
 import sys
 from pathlib import Path
 from urllib.parse import urlsplit
 
 from wolf_ai.cloud_browser import BrowserSafetyError
-from wolf_ai.private_browser import prohibit_ci, profile_directory
+from wolf_ai.private_browser import profile_directory, prohibit_ci
 
 STUDIO_URL = "https://www.tiktok.com/tiktokstudio/upload"
 ALLOWED_HOSTS = {"www.tiktok.com", "tiktok.com", "studio.tiktok.com"}

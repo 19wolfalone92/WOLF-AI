@@ -3,8 +3,8 @@
 CI source contracts augment executable JDK policy tests and Android assembly.
 They do not claim universal device control or successful third-party uploads.
 """
-from pathlib import Path
 import unittest
+from pathlib import Path
 
 ROOT=Path("android/app/src/main/java/ai/wolf/autopilot")
 

@@ -1,6 +1,6 @@
 """Screenshot regression: WOLF must respond instantly to common prompts and speak on demand."""
-from pathlib import Path
 import unittest
+from pathlib import Path
 
 ROOT=Path("android/app/src/main/java/ai/wolf/autopilot")
 def java(n):return (ROOT/(n+".java")).read_text("utf-8")

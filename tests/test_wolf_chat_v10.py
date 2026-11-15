@@ -1,6 +1,6 @@
 """WOLF 10 chat-first release contracts and Android safety boundaries."""
-from pathlib import Path
 import unittest
+from pathlib import Path
 
 ROOT = Path("android/app/src/main/java/ai/wolf/autopilot")
 

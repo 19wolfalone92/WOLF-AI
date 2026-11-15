@@ -1,6 +1,6 @@
 """WOLF AI 14 hybrid inference and authenticated browser regression contracts."""
-from pathlib import Path
 import unittest
+from pathlib import Path
 
 ROOT=Path("android/app/src/main/java/ai/wolf/autopilot")
 

@@ -3,8 +3,8 @@
 These are structural checks. GitHub Actions also executes real Java routing and
 batch-planner tests and compiles an installable Android APK.
 """
-from pathlib import Path
 import unittest
+from pathlib import Path
 
 ROOT = Path("android/app/src/main/java/ai/wolf/autopilot")
 

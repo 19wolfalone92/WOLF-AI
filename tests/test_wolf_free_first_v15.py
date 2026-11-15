@@ -1,6 +1,6 @@
 """WOLF 15: real source safety contracts. No model downloads or payments."""
-from pathlib import Path
 import unittest
+from pathlib import Path
 
 ROOT = Path("android/app/src/main/java/ai/wolf/autopilot")
 

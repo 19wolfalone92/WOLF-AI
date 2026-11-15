@@ -1,9 +1,8 @@
 """Pure-stdlib integration contracts and Android security audit for WOLF 17.3."""
 from __future__ import annotations
 
-import json
-from pathlib import Path
 import unittest
+from pathlib import Path
 
 from wolf_ai.dispatch_contract import schema, validate_dispatch
 from wolf_ai.orchestrator import PROJECTS, recipes

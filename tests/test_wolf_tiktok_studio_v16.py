@@ -7,8 +7,12 @@ from unittest.mock import patch
 
 from wolf_ai.cloud_browser import BrowserSafetyError
 from wolf_ai.tiktok_studio import (
-    STUDIO_URL, MAX_CAPTION, assert_studio, valid_video,
-    valid_caption, prohibit_ci,
+    MAX_CAPTION,
+    STUDIO_URL,
+    assert_studio,
+    prohibit_ci,
+    valid_caption,
+    valid_video,
 )
 
 
